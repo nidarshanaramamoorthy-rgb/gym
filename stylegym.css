@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #100c18;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: #1b1428;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+}
+
+span {
+    color: #b47aff;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b47aff;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 60px 7%;
+    background: linear-gradient(120deg, #211434, #100c18);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    line-height: 1.2;
+}
+
+.hero p {
+    margin: 20px 0;
+    color: #d0c4df;
+}
+
+.hero-image img {
+    width: min(100%, 420px);
+    border-radius: 20px;
+}
+
+.btn, button {
+    background: #9b5de5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover, button:hover {
+    background: #7738c8;
+    transform: translateY(-2px);
+}
+
+.section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section > p {
+    max-width: 750px;
+    margin: auto;
+    color: #c9c0d5;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+}
+
+.card, .calculator {
+    background: #211931;
+    border: 1px solid #45315e;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover, .calculator:hover {
+    transform: translateY(-5px);
+    border-color: #b47aff;
+}
+
+.card h3, .calculator h3 {
+    color: #c49aff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #d2c9dc;
+}
+
+.calculator {
+    max-width: 480px;
+    margin: 25px auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 9px 0;
+    border: 1px solid #624b80;
+    border-radius: 8px;
+    background: #130e1d;
+    color: white;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #a89ab8;
+}
+
+.calculator button {
+    margin: 8px 3px;
+}
+
+.calculator p {
+    margin-top: 15px;
+}
+
+#exerciseList, #goalList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#exerciseList li, #goalList li {
+    padding: 10px;
+    margin: 8px;
+    background: #332448;
+    border-radius: 7px;
+}
+
+details {
+    max-width: 650px;
+    margin: 12px auto;
+    padding: 18px;
+    text-align: left;
+    background: #211931;
+    border-radius: 10px;
+}
+
+summary {
+    cursor: pointer;
+    color: #c49aff;
+}
+
+footer {
+    background: #1b1428;
+    text-align: center;
+    padding: 35px;
+    color: #c8bdd5;
+}
+
+@media(max-width: 800px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media(max-width: 480px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+}

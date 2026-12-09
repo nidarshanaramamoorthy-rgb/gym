@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone | Gym & Fitness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">FIT<span>ZONE</span></h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#workouts">Workouts</a>
+        <a href="#calculators">Calculators</a>
+        <a href="#nutrition">Nutrition</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>BUILD YOUR <span>STRENGTH</span></h1>
+        <p>Train smarter. Stay stronger. Live healthier.</p>
+        <a href="#workouts" class="btn">Explore Workouts</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700"
+             alt="Fitness training equipment">
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About <span>FitZone</span></h2>
+    <p>FitZone is your digital fitness companion. Explore workouts,
+       calculate fitness measurements, learn about nutrition and
+       track your fitness goals.</p>
+</section>
+
+<section id="workouts" class="section">
+    <h2>Workout <span>Programs</span></h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Strength Training</h3>
+            <p>Build strength through guided resistance exercises.</p>
+        </div>
+        <div class="card">
+            <h3>Cardio</h3>
+            <p>Improve endurance with walking, running and cycling.</p>
+        </div>
+        <div class="card">
+            <h3>Yoga</h3>
+            <p>Practice flexibility, balance and relaxation.</p>
+        </div>
+        <div class="card">
+            <h3>Flexibility</h3>
+            <p>Explore stretching and mobility exercises.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="exercise">
+    <h2>Exercise <span>Library</span></h2>
+    <div class="cards">
+        <div class="card"><h3>Push-ups</h3><p>Upper body exercise.</p></div>
+        <div class="card"><h3>Squats</h3><p>Lower body exercise.</p></div>
+        <div class="card"><h3>Plank</h3><p>Core stability exercise.</p></div>
+        <div class="card"><h3>Jumping Jacks</h3><p>Full body movement.</p></div>
+    </div>
+</section>
+
+<section class="section" id="trainers">
+    <h2>Our <span>Trainers</span></h2>
+    <div class="cards">
+        <div class="card"><h3>Alex Morgan</h3><p>Strength Coach</p></div>
+        <div class="card"><h3>Sarah James</h3><p>Yoga Instructor</p></div>
+        <div class="card"><h3>David Lee</h3><p>Cardio Coach</p></div>
+    </div>
+</section>
+
+<section class="section" id="calculators">
+    <h2>Fitness <span>Calculators</span></h2>
+
+    <div class="calculator">
+        <h3>BMI Calculator</h3>
+        <input type="number" id="height" placeholder="Height in cm">
+        <input type="number" id="weight" placeholder="Weight in kg">
+        <button onclick="calculateBMI()">Calculate BMI</button>
+        <p id="bmiResult"></p>
+    </div>
+
+    <div class="calculator">
+        <h3>BMR Calculator</h3>
+        <input type="number" id="bmrAge" placeholder="Age">
+        <select id="bmrSex">
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+        </select>
+        <input type="number" id="bmrHeight" placeholder="Height in cm">
+        <input type="number" id="bmrWeight" placeholder="Weight in kg">
+        <button onclick="calculateBMR()">Calculate BMR</button>
+        <p id="bmrResult"></p>
+    </div>
+
+    <div class="calculator">
+        <h3>Daily Calorie Estimator</h3>
+        <input type="number" id="calAge" placeholder="Age">
+        <select id="calSex">
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+        </select>
+        <input type="number" id="calHeight" placeholder="Height in cm">
+        <input type="number" id="calWeight" placeholder="Weight in kg">
+        <select id="activity">
+            <option value="1.2">Low activity</option>
+            <option value="1.375">Light activity</option>
+            <option value="1.55">Moderate activity</option>
+            <option value="1.725">High activity</option>
+        </select>
+        <button onclick="calculateCalories()">Estimate Calories</button>
+        <p id="calResult"></p>
+    </div>
+
+    <div class="calculator">
+        <h3>Water Intake Estimator</h3>
+        <input type="number" id="waterWeight" placeholder="Weight in kg">
+        <button onclick="calculateWater()">Estimate Water</button>
+        <p id="waterResult"></p>
+    </div>
+
+    <div class="calculator">
+        <h3>Body Fat Estimator</h3>
+        <p>Body fat estimation requires additional measurements.
+           Use a validated calculator and qualified guidance.</p>
+    </div>
+</section>
+
+<section class="section" id="tools">
+    <h2>Workout <span>Tools</span></h2>
+
+    <div class="calculator">
+        <h3>Workout Timer</h3>
+        <h2 id="timer">00:00</h2>
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <div class="calculator">
+        <h3>Stopwatch</h3>
+        <h2 id="stopwatch">00:00</h2>
+        <button onclick="startStopwatch()">Start</button>
+        <button onclick="stopStopwatch()">Stop</button>
+        <button onclick="resetStopwatch()">Reset</button>
+    </div>
+</section>
+
+<section class="section" id="nutrition">
+    <h2>Nutrition <span>Guide</span></h2>
+    <div class="cards">
+        <div class="card"><h3>Protein</h3><p>Eggs, beans, lentils and dairy.</p></div>
+        <div class="card"><h3>Carbohydrates</h3><p>Rice, oats, fruits and whole grains.</p></div>
+        <div class="card"><h3>Healthy Fats</h3><p>Nuts, seeds and plant oils.</p></div>
+        <div class="card"><h3>Hydration</h3><p>Drink water regularly throughout the day.</p></div>
+    </div>
+</section>
+
+<section class="section" id="membership">
+    <h2>Membership <span>Plans</span></h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Basic</h3><h2>₹499/month</h2>
+            <p>Workout library access</p>
+        </div>
+        <div class="card">
+            <h3>Standard</h3><h2>₹999/month</h2>
+            <p>Workout and nutrition guides</p>
+        </div>
+        <div class="card">
+            <h3>Premium</h3><h2>₹1499/month</h2>
+            <p>All digital features</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="dashboard">
+    <h2>Fitness <span>Dashboard</span></h2>
+    <div class="calculator">
+        <h3>Exercise Tracker</h3>
+        <input id="exerciseName" placeholder="Exercise name">
+        <button onclick="addExercise()">Add Exercise</button>
+        <ul id="exerciseList"></ul>
+    </div>
+
+    <div class="calculator">
+        <h3>Goal Tracker</h3>
+        <input id="goalName" placeholder="Enter your goal">
+        <button onclick="addGoal()">Add Goal</button>
+        <ul id="goalList"></ul>
+    </div>
+
+    <div class="calculator">
+        <h3>Progress Summary</h3>
+        <p id="progress">Exercises completed: 0</p>
+    </div>
+</section>
+
+<section class="section" id="account">
+    <h2>Join <span>FitZone</span></h2>
+    <div class="calculator">
+        <h3>Create Account (Demo)</h3>
+        <input id="username" placeholder="Your name">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="signup()">Sign Up</button>
+        <p id="accountResult"></p>
+        <p>Demo only: do not enter a real password.</p>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact <span>Us</span></h2>
+    <div class="calculator">
+        <input id="contactName" placeholder="Your name">
+        <input id="contactEmail" type="email" placeholder="Your email">
+        <textarea id="message" placeholder="Your message"></textarea>
+        <button onclick="sendMessage()">Submit</button>
+        <p id="contactResult"></p>
+    </div>
+</section>
+
+<section class="section" id="faq">
+    <h2>Frequently Asked <span>Questions</span></h2>
+    <details>
+        <summary>What is FitZone?</summary>
+        <p>A digital fitness and workout platform.</p>
+    </details>
+    <details>
+        <summary>Are the calculators free?</summary>
+        <p>Yes, all included calculators are free.</p>
+    </details>
+    <details>
+        <summary>Can beginners use FitZone?</summary>
+        <p>Yes, the website includes beginner-friendly information.</p>
+    </details>
+</section>
+
+<footer>
+    <h2>FIT<span>ZONE</span></h2>
+    <p>Train Smart. Live Strong.</p>
+    <p>© 2026 FitZone. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
